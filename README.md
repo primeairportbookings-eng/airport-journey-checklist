@@ -13,11 +13,25 @@ A practical planning checklist from [Prime Airport Transfer](https://www.primeai
 ## If you book an airport transfer
 
 - [ ] Give the exact pickup address and destination terminal, rather than only a town or airport name.
-- [ ] Count every passenger, large suitcase, cabin bag, pushchair and mobility aid. Confirm that the selected vehicle accommodates the actual group and luggage.
+- [ ] Count passengers, large suitcases and cabin bags separately for each leg. Check the limits with your operator. If you’re travelling with Prime, use the [vehicle and luggage table](https://www.primeairporttransfer.co.uk/fleet.php) to check all three counts.
+- [ ] Give the operator the dimensions of folded pushchairs, mobility aids and other bulky items. Ask them to confirm the load will fit.
 - [ ] Request any child seats in advance and get confirmation of availability and suitability.
 - [ ] For airport arrivals, provide the flight number and arrival date. Confirm how the pickup time, flight delays and waiting allowance will be handled.
 - [ ] Save the agreed meeting point, driver contact procedure and the operator's public phone number. Pickup arrangements vary by airport and booking.
 - [ ] Check what the quoted fare includes and read the cancellation and waiting terms before paying.
+
+<details>
+<summary>Will a folded pushchair fit with two suitcases?</summary>
+
+Two adults and a toddler need three passenger seats. Even if both suitcases are within the car’s luggage allowance, the pushchair still needs floor space in the boot. Fold it as you will for the journey and measure it with the wheels attached.
+
+![Count the pushchair too. A folded pushchair beside a suitcase and an overnight bag. AI illustration by Prime Airport Transfer.](https://primeairporttransfertips.wordpress.com/wp-content/uploads/2026/12/airport-transfer-folded-pushchair-luggage.jpg)
+
+Copy this into a private message to your operator and fill in the measurements.
+
+> Three passengers including one toddler, two large cases, one overnight bag and a folded pushchair measuring [length] × [width] × [height] cm. Can you confirm which vehicle will take everything and whether a child seat is available?
+
+</details>
 
 ## On the day
 
